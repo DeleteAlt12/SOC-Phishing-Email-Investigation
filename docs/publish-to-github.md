@@ -12,4 +12,4 @@
 8. Verify the README displays and the links and image work. Make the repository public only if you are comfortable sharing it. No real emails or credentials belong in the project.
 9. Pin the repository on your GitHub profile and add its link to your resume or LinkedIn project entry.
 
-Keep the training/AI-assisted disclosure. Add a dated reflection explaining what you personally reproduced, learned and changed. Do not represent the sample as an actual employer's incident.
+Keep the simulated-training scope clear. Add a dated reflection explaining what you personally reproduced, learned and changed. Do not represent the sample as an actual employer's incident.
