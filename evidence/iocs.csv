@@ -1,0 +1,8 @@
+"Type","Indicator","Source","Context","Status"
+"Sender email","support[@]account-verification[.]example","From","Visible sender","Synthetic"
+"Sender domain","account-verification[.]example","From","Impersonation context","Synthetic"
+"Reply-To email","helpdesk[@]reply-center[.]example","Reply-To","Different reply domain","Synthetic"
+"Envelope sender","bounce[@]account-verification[.]example","Return-Path","Simulated bounce address","Synthetic"
+"IPv4","192[.]0[.]2[.]44","Received","RFC 5737 documentation IP","Synthetic"
+"URL","hxxps://login-review[.]example/verify","Body","Unvisited credential lure","Synthetic"
+"Destination domain","login-review[.]example","Body","Reserved training domain","Synthetic"
