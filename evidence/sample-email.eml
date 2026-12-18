@@ -1,0 +1,27 @@
+Return-Path: <bounce@account-verification.example>
+Received: from relay.account-verification.example (relay.account-verification.example [192.0.2.44])
+ by mx.training-company.example with ESMTP id PHISH001; Fri, 18 Dec 2026 14:02:00 +0000
+Authentication-Results: mx.training-company.example;
+ spf=fail smtp.mailfrom=account-verification.example;
+ dkim=none;
+ dmarc=fail header.from=account-verification.example
+From: Microsoft IT Support <support@account-verification.example>
+Reply-To: helpdesk@reply-center.example
+To: employee@training-company.example
+Subject: URGENT: Your Microsoft 365 Account Will Be Disabled
+Date: Fri, 18 Dec 2026 14:01:00 +0000
+Message-ID: <phish-001@account-verification.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+X-Training-Only: synthetic fixture; not a delivered email
+
+Dear Employee,
+
+We detected unusual activity associated with your Microsoft 365 account.
+You must verify your credentials within 30 minutes to prevent your
+account from being permanently disabled.
+
+Training destination: https://login-review.example/verify
+
+Thank you,
+Microsoft IT Support Team
