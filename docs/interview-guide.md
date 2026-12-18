@@ -1,6 +1,6 @@
 # Interview preparation
 
-Before using this project in an application, extract the archive, run both scripts, and explain the report in your own words. The initial project was AI-assisted; do not present it as a real SOC case or claim tool use you did not perform.
+Before using this project in an application, extract the archive, run both scripts, and explain the report in your own words. Do not present it as a real SOC case or claim tool use you did not perform.
 
 ## 60-second walkthrough (adapt after personally reproducing)
 
