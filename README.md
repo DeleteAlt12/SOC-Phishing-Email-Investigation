@@ -8,7 +8,7 @@ This portfolio lab models a Tier 1 SOC analyst investigating an employee-reporte
 
 **Outcome:** High-confidence suspicious email consistent with attempted credential harvesting. Credential theft, delivery to additional recipients, user clicks, and account compromise were **not** established. Containment actions are proposed, not performed.
 
-> Training disclosure: This is a fictional, AI-assisted portfolio case, not a real incident or a record of professional SOC employment. All addresses and headers are synthetic. The included PowerShell analysis runs locally on the sample. No live URL, reputation service, or mailbox was accessed.
+> Training scope: This is a fictional portfolio case, not a real incident or a record of professional SOC employment. All addresses and headers are synthetic. The included PowerShell analysis runs locally on the sample. No live URL, reputation service, or mailbox was accessed.
 
 ## Objectives
 
