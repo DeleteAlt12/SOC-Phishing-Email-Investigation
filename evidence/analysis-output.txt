@@ -1,0 +1,23 @@
+PHISH-001 | OFFLINE STATIC ANALYSIS
+Synthetic sample - no live network activity
+
+Sample: sample-email.eml
+SHA-256: cc0e8b06049cbadbf5c7b88fc6b67cd543afd8a57b764c730037ec0916f4ff44
+Subject: URGENT: Your Microsoft 365 Account Will Be Disabled
+Sender: support[@]account-verification[.]example
+Reply-To: helpdesk[@]reply-center[.]example
+Return-Path: bounce[@]account-verification[.]example
+Source IP: 192[.]0[.]2[.]44
+URL: hxxps://login-review[.]example/verify
+
+Authentication results (from synthetic header, not independently validated):
+  SPF:   fail
+  DKIM:  none
+  DMARC: fail
+
+30-minute urgency found: True
+Credential request found: True
+IOC entries extracted: 7
+External requests: 0
+User interaction: Unknown
+Compromise: Not established
