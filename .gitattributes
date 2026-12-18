@@ -1,0 +1,3 @@
+# Preserve the original fixture bytes and allow consistent SHA-256 on checkout.
+*.eml -text
+*.png binary
